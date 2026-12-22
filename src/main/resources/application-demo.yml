@@ -1,0 +1,6 @@
+# Local development only. Never use these values in a real deployment.
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:local-demo-secret-local-demo-secret-0123456789}
+  demo:
+    password: ${APP_DEMO_PASSWORD:demo-password-123}
