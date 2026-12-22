@@ -1,0 +1,10 @@
+# PostgreSQL for the "postgres" profile (see README).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: pharma
+      POSTGRES_USER: pharma
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+    ports:
+      - "5432:5432"
